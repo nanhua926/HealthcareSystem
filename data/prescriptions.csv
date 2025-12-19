@@ -1,0 +1,7 @@
+prescription_id,patient_id,clinician_id,appointment_id,prescription_date,medication_name,dosage,frequency,duration_days,quantity,instructions,pharmacy_name,status,issue_date
+RX001,P001,C001,A001,2025-12-17,Simvastatin,20mg,Once daily,28,0,Take with evening meal,Boots Pharmacy Birmingham,Issued,2025-12-17
+RX002,P002,C009,A002,2025-12-17,Paracetamol,500mg,As required,7,0,Max 8 tablets in 24 hours,Superdrug Birmingham Central,Issued,2025-12-17
+RX003,P003,C003,A003,2025-12-17,Ramipril,5mg,Once daily,28,0,Take in morning,Lloyds Pharmacy Solihull,Issued,2025-12-17
+RX004,P004,C002,A004,2025-12-17,GTN Spray,400mcg,As required,30,0,Use for chest pain episodes,Boots Pharmacy Birmingham,Issued,2025-12-17
+RX005,P006,C004,A006,2025-12-17,Metformin,500mg,Twice daily,28,0,Take with meals,Asda Pharmacy Sutton,Issued,2025-12-17
+RX-1765948805168,P002,C002,N/A,2025-12-17,132,123,Daily,7,1,123,Hospital Pharm,Issued,2025-12-17
